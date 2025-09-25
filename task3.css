@@ -1,0 +1,31 @@
+.header{
+    text-align: center;
+    color: brown;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.inner {
+    font-style: italic;
+    background-color: rgb(251, 251, 246);
+    padding: 20px;
+    border-left: 5px solid rgb(0, 139, 238);
+    margin-top: 30px;
+}
+.head{
+    text-align: center;
+    color: brown;
+    font-style: italic;
+    font-family: 'Courier New';
+}
+.text{
+    font-size: medium;
+    font-style: italic;
+    font-weight: lighter;
+    text-align: center;
+    color: brown;
+}
+.foot{
+    border-left: 5px solid orange;
+    padding: 10px;
+    margin: auto;
+    background-color: yellow;
+}

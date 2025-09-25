@@ -1,0 +1,27 @@
+body{
+    background-color: rgb(251, 251, 246);
+}
+.one{
+    border-radius: 10px;
+    padding: 20px;
+    margin: 20px;
+    box-shadow: 0 0 5px rgba(0,0,0,0.5);
+    background-color: white;
+    border: 2px solid dodgerblue;
+    width: 500px; 
+}
+.two{
+    background-color: #ccf2cc;
+    border: 2px dashed green;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 20px;
+    width: 450px; 
+}
+.three{
+    background-color: #f2f2f2;
+    border: 1px solid lightgray;
+    padding: 20px;
+    margin: 20px;
+    width: 400px; 
+}
